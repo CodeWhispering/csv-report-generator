@@ -1,0 +1,13 @@
+{
+  "relata": 1,
+  "spec": {
+    "title": "Produtos mais vendidos",
+    "groups": [{ "column": "Produto" }],
+    "measures": [
+      { "fn": "soma", "column": "Total", "label": "Faturamento" },
+      { "fn": "soma", "column": "Quantidade", "label": "Unidades" }
+    ],
+    "sort": { "by": 0, "desc": true },
+    "top": 8
+  }
+}

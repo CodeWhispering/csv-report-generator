@@ -1,0 +1,747 @@
+﻿Data;Pedido;Cidade;UF;Categoria;Produto;Quantidade;Valor unitário;Total;Vendedor;Pagamento
+01/01/2026;10401;Uberlândia;MG;Mochilas;Estojo duplo;1;35,91;35,91;Loja virtual;Cartão de crédito
+01/01/2026;10402;Piracicaba;SP;Escrita;Lapiseira 0,5;3;12,90;38,70;Diego;Pix
+01/01/2026;10403;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);1;26,91;26,91;Carla;Pix
+01/01/2026;10404;Campinas;SP;Escritório;Pasta sanfonada 12 divisões;1;34,50;34,50;Loja virtual;Cartão de crédito
+01/01/2026;10405;Piracicaba;SP;Arte;Bloco canson A4 140g;4;22,41;89,64;Carla;Cartão de crédito
+01/01/2026;10406;Piracicaba;SP;Escrita;Lapiseira 0,5;5;12,90;64,50;Bruno;Cartão de débito
+02/01/2026;10407;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;3;29,61;88,83;Diego;Cartão de crédito
+02/01/2026;10408;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Diego;Cartão de crédito
+02/01/2026;10409;Piracicaba;SP;Arte;Bloco canson A4 140g;3;24,90;74,70;Bruno;Pix
+02/01/2026;10410;Uberlândia;MG;Arte;Bloco canson A4 140g;2;22,41;44,82;Loja virtual;Boleto
+02/01/2026;10411;Piracicaba;SP;Cadernos;Planner semanal 2026;6;59,90;359,40;Diego;Cartão de débito
+02/01/2026;10412;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);3;29,90;89,70;Ana;Cartão de crédito
+02/01/2026;10413;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);3;44,00;132,00;Carla;Boleto
+02/01/2026;10414;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);6;27,50;165,00;Ana;Pix
+02/01/2026;10415;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Ana;Cartão de débito
+03/01/2026;10416;Campinas;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Loja virtual;Cartão de débito
+03/01/2026;10417;Uberlândia;MG;Escritório;Papel sulfite A4 (resma);3;29,90;89,70;Loja virtual;Cartão de débito
+03/01/2026;10418;Piracicaba;SP;Arte;Bloco canson A4 140g;6;24,90;149,40;Ana;Cartão de crédito
+03/01/2026;10419;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Carla;Pix
+03/01/2026;10420;Piracicaba;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Bruno;Pix
+03/01/2026;10421;São Paulo;SP;Escritório;Grampeador de mesa;6;38,90;233,40;Loja virtual;Boleto
+03/01/2026;10422;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Carla;Cartão de débito
+05/01/2026;10423;Piracicaba;SP;Cadernos;Planner semanal 2026;3;59,90;179,70;Ana;Pix
+05/01/2026;10424;Campinas;SP;Escritório;Grampeador de mesa;2;38,90;77,80;Loja virtual;Boleto
+05/01/2026;10425;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Diego;Boleto
+05/01/2026;10426;Belo Horizonte;MG;Escritório;Papel sulfite A4 (resma);3;29,90;89,70;Loja virtual;Boleto
+05/01/2026;10427;Rio Claro;SP;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Loja virtual;Cartão de crédito
+05/01/2026;10428;Uberlândia;MG;Arte;Aquarela 24 cores;5;89,00;445,00;Loja virtual;Pix
+05/01/2026;10429;Limeira;SP;Escritório;Grampeador de mesa;4;35,01;140,04;Loja virtual;Cartão de crédito
+05/01/2026;10430;Piracicaba;SP;Escritório;Grampeador de mesa;1;38,90;38,90;Bruno;Cartão de crédito
+06/01/2026;10431;Curitiba;PR;Escritório;Papel sulfite A4 (resma);2;29,90;59,80;Loja virtual;Pix
+06/01/2026;10432;Curitiba;PR;Cadernos;Caderno universitário 10 matérias;1;29,61;29,61;Loja virtual;Boleto
+06/01/2026;10433;Belo Horizonte;MG;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Loja virtual;Pix
+06/01/2026;10434;Limeira;SP;Escritório;Grampeador de mesa;1;38,90;38,90;Loja virtual;Pix
+06/01/2026;10435;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Carla;Pix
+06/01/2026;10436;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;5;34,50;172,50;Ana;Boleto
+06/01/2026;10437;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Bruno;Cartão de débito
+07/01/2026;10438;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Ana;Pix
+07/01/2026;10439;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;5;34,50;172,50;Bruno;Pix
+07/01/2026;10440;Piracicaba;SP;Escrita;Lapiseira 0,5;3;12,90;38,70;Carla;Cartão de crédito
+07/01/2026;10441;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);6;39,60;237,60;Diego;Cartão de crédito
+07/01/2026;10442;Belo Horizonte;MG;Cadernos;Planner semanal 2026;6;59,90;359,40;Loja virtual;Boleto
+08/01/2026;10443;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;6;32,90;197,40;Ana;Cartão de crédito
+08/01/2026;10444;Piracicaba;SP;Escrita;Lapiseira 0,5;4;12,90;51,60;Carla;Boleto
+08/01/2026;10445;Piracicaba;SP;Arte;Pincel chato (kit 5);3;36,00;108,00;Diego;Pix
+08/01/2026;10446;São Paulo;SP;Escritório;Pasta sanfonada 12 divisões;3;31,05;93,15;Loja virtual;Cartão de débito
+08/01/2026;10447;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);5;44,00;220,00;Ana;Cartão de débito
+08/01/2026;10448;Piracicaba;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Diego;Boleto
+08/01/2026;10449;Limeira;SP;Cadernos;Caderno brochura capa dura;6;18,50;111,00;Loja virtual;Pix
+09/01/2026;10450;Uberlândia;MG;Escritório;Grampeador de mesa;2;38,90;77,80;Loja virtual;Boleto
+09/01/2026;10451;Rio Claro;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Loja virtual;Cartão de crédito
+09/01/2026;10452;Piracicaba;SP;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Carla;Cartão de crédito
+09/01/2026;10453;Piracicaba;SP;Arte;Pincel chato (kit 5);4;32,40;129,60;Ana;Pix
+09/01/2026;10454;São Paulo;SP;Escritório;Pasta sanfonada 12 divisões;6;34,50;207,00;Loja virtual;Cartão de crédito
+09/01/2026;10455;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;4;34,50;138,00;Ana;Cartão de crédito
+09/01/2026;10456;Campinas;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Loja virtual;Cartão de crédito
+09/01/2026;10457;Limeira;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Loja virtual;Cartão de débito
+10/01/2026;10458;Uberlândia;MG;Cadernos;Planner semanal 2026;5;59,90;299,50;Loja virtual;Boleto
+10/01/2026;10459;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;3;34,50;103,50;Ana;Cartão de crédito
+10/01/2026;10460;Belo Horizonte;MG;Cadernos;Planner semanal 2026;4;53,91;215,64;Loja virtual;Boleto
+10/01/2026;10461;Campinas;SP;Escritório;Grampeador de mesa;3;38,90;116,70;Loja virtual;Cartão de crédito
+10/01/2026;10462;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Diego;Pix
+10/01/2026;10463;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Diego;Cartão de crédito
+12/01/2026;10464;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;6;34,50;207,00;Bruno;Pix
+12/01/2026;10465;Piracicaba;SP;Cadernos;Caderno brochura capa dura;5;18,50;92,50;Diego;Boleto
+12/01/2026;10466;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;4;34,50;138,00;Bruno;Cartão de crédito
+12/01/2026;10467;Piracicaba;SP;Cadernos;Caderno brochura capa dura;3;18,50;55,50;Ana;Pix
+12/01/2026;10468;Piracicaba;SP;Arte;Pincel chato (kit 5);2;36,00;72,00;Bruno;Boleto
+12/01/2026;10469;Campinas;SP;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Pix
+12/01/2026;10470;Piracicaba;SP;Escrita;Lapiseira 0,5;3;12,90;38,70;Carla;Pix
+12/01/2026;10471;Piracicaba;SP;Cadernos;Planner semanal 2026;4;59,90;239,60;Ana;Cartão de crédito
+13/01/2026;10472;São Paulo;SP;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Cartão de crédito
+13/01/2026;10473;Piracicaba;SP;Arte;Bloco canson A4 140g;6;24,90;149,40;Carla;Cartão de débito
+13/01/2026;10474;Curitiba;PR;Cadernos;Caderno brochura capa dura;3;18,50;55,50;Loja virtual;Cartão de débito
+13/01/2026;10475;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Diego;Cartão de crédito
+13/01/2026;10476;Rio Claro;SP;Cadernos;Caderno universitário 10 matérias;6;32,90;197,40;Loja virtual;Cartão de débito
+13/01/2026;10477;Belo Horizonte;MG;Cadernos;Planner semanal 2026;5;53,91;269,55;Loja virtual;Boleto
+13/01/2026;10478;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);2;29,90;59,80;Ana;Cartão de débito
+14/01/2026;10479;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Bruno;Cartão de débito
+14/01/2026;10480;Piracicaba;SP;Arte;Pincel chato (kit 5);6;36,00;216,00;Diego;Boleto
+14/01/2026;10481;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;6;34,50;207,00;Bruno;Pix
+14/01/2026;10482;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);4;44,00;176,00;Ana;Cartão de crédito
+14/01/2026;10483;Curitiba;PR;Arte;Aquarela 24 cores;4;89,00;356,00;Loja virtual;Cartão de débito
+14/01/2026;10484;Campinas;SP;Escritório;Papel sulfite A4 (resma);3;29,90;89,70;Loja virtual;Pix
+14/01/2026;10485;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Diego;Boleto
+14/01/2026;10486;Piracicaba;SP;Escritório;Grampeador de mesa;3;38,90;116,70;Carla;Cartão de crédito
+15/01/2026;10487;Rio Claro;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Loja virtual;Cartão de débito
+15/01/2026;10488;Curitiba;PR;Arte;Bloco canson A4 140g;5;24,90;124,50;Loja virtual;Pix
+15/01/2026;10489;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);6;44,00;264,00;Ana;Pix
+15/01/2026;10490;Campinas;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Loja virtual;Boleto
+15/01/2026;10491;Piracicaba;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Bruno;Pix
+15/01/2026;10492;Campinas;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Cartão de crédito
+15/01/2026;10493;São Paulo;SP;Arte;Pincel chato (kit 5);6;36,00;216,00;Loja virtual;Cartão de crédito
+16/01/2026;10494;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Carla;Pix
+16/01/2026;10495;Piracicaba;SP;Cadernos;Planner semanal 2026;2;59,90;119,80;Carla;Cartão de débito
+16/01/2026;10496;São Paulo;SP;Mochilas;Estojo duplo;2;35,91;71,82;Loja virtual;Cartão de crédito
+16/01/2026;10497;Piracicaba;SP;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Diego;Boleto
+16/01/2026;10498;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Diego;Boleto
+16/01/2026;10499;Piracicaba;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Carla;Boleto
+16/01/2026;10500;Piracicaba;SP;Cadernos;Caderno brochura capa dura;4;18,50;74,00;Carla;Cartão de débito
+17/01/2026;10501;São Paulo;SP;Cadernos;Caderno universitário 10 matérias;4;32,90;131,60;Loja virtual;Boleto
+17/01/2026;10502;Piracicaba;SP;Cadernos;Planner semanal 2026;5;59,90;299,50;Diego;Cartão de débito
+17/01/2026;10503;Piracicaba;SP;Arte;Aquarela 24 cores;3;89,00;267,00;Diego;Boleto
+17/01/2026;10504;Piracicaba;SP;Arte;Bloco canson A4 140g;2;24,90;49,80;Diego;Cartão de crédito
+17/01/2026;10505;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;6;32,90;197,40;Bruno;Pix
+17/01/2026;10506;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Carla;Pix
+17/01/2026;10507;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;2;34,50;69,00;Carla;Cartão de débito
+19/01/2026;10508;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;5;32,90;164,50;Ana;Pix
+19/01/2026;10509;São Paulo;SP;Cadernos;Planner semanal 2026;4;59,90;239,60;Loja virtual;Cartão de débito
+19/01/2026;10510;Rio Claro;SP;Arte;Aquarela 24 cores;5;89,00;445,00;Loja virtual;Boleto
+19/01/2026;10511;Rio Claro;SP;Arte;Pincel chato (kit 5);1;36,00;36,00;Loja virtual;Boleto
+19/01/2026;10512;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);2;26,91;53,82;Diego;Boleto
+19/01/2026;10513;Uberlândia;MG;Mochilas;Mochila escolar reforçada;2;170,91;341,82;Loja virtual;Cartão de crédito
+20/01/2026;10514;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Diego;Cartão de crédito
+20/01/2026;10515;Uberlândia;MG;Escritório;Pasta sanfonada 12 divisões;3;34,50;103,50;Loja virtual;Boleto
+20/01/2026;10516;Limeira;SP;Arte;Bloco canson A4 140g;2;22,41;44,82;Loja virtual;Pix
+20/01/2026;10517;Rio Claro;SP;Arte;Aquarela 24 cores;5;89,00;445,00;Loja virtual;Cartão de débito
+20/01/2026;10518;Rio Claro;SP;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Cartão de débito
+20/01/2026;10519;Belo Horizonte;MG;Escrita;Caneta gel 0,7 (caixa c/ 12);5;44,00;220,00;Loja virtual;Cartão de crédito
+20/01/2026;10520;Limeira;SP;Escritório;Grampeador de mesa;1;35,01;35,01;Loja virtual;Pix
+20/01/2026;10521;Piracicaba;SP;Arte;Bloco canson A4 140g;4;24,90;99,60;Bruno;Pix
+20/01/2026;10522;Curitiba;PR;Escrita;Marca-texto pastel (kit 6);6;24,75;148,50;Loja virtual;Pix
+21/01/2026;10523;Piracicaba;SP;Cadernos;Caderno brochura capa dura;5;18,50;92,50;Bruno;Boleto
+21/01/2026;10524;Piracicaba;SP;Arte;Pincel chato (kit 5);4;36,00;144,00;Ana;Cartão de débito
+21/01/2026;10525;Limeira;SP;Arte;Pincel chato (kit 5);3;36,00;108,00;Loja virtual;Cartão de crédito
+21/01/2026;10526;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Diego;Cartão de crédito
+21/01/2026;10527;Curitiba;PR;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Loja virtual;Boleto
+21/01/2026;10528;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Ana;Pix
+22/01/2026;10529;Belo Horizonte;MG;Escritório;Grampeador de mesa;1;35,01;35,01;Loja virtual;Boleto
+22/01/2026;10530;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Ana;Cartão de débito
+22/01/2026;10531;Curitiba;PR;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Loja virtual;Boleto
+22/01/2026;10532;Rio Claro;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Loja virtual;Pix
+22/01/2026;10533;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Carla;Cartão de débito
+22/01/2026;10534;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Ana;Boleto
+22/01/2026;10535;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);6;27,50;165,00;Carla;Cartão de crédito
+23/01/2026;10536;Uberlândia;MG;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Pix
+23/01/2026;10537;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Ana;Cartão de crédito
+23/01/2026;10538;Piracicaba;SP;Escritório;Grampeador de mesa;4;38,90;155,60;Carla;Cartão de crédito
+23/01/2026;10539;Limeira;SP;Mochilas;Mochila escolar reforçada;2;170,91;341,82;Loja virtual;Pix
+23/01/2026;10540;Belo Horizonte;MG;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Loja virtual;Boleto
+23/01/2026;10541;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Diego;Pix
+23/01/2026;10542;Curitiba;PR;Cadernos;Caderno brochura capa dura;4;16,65;66,60;Loja virtual;Boleto
+24/01/2026;10543;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Bruno;Cartão de débito
+24/01/2026;10544;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Ana;Cartão de crédito
+24/01/2026;10545;Campinas;SP;Escritório;Pasta sanfonada 12 divisões;5;34,50;172,50;Loja virtual;Pix
+24/01/2026;10546;Piracicaba;SP;Escritório;Grampeador de mesa;4;35,01;140,04;Ana;Boleto
+24/01/2026;10547;Piracicaba;SP;Cadernos;Planner semanal 2026;4;53,91;215,64;Carla;Pix
+24/01/2026;10548;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;3;34,50;103,50;Bruno;Boleto
+26/01/2026;10549;Belo Horizonte;MG;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Pix
+26/01/2026;10550;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;29,61;29,61;Diego;Boleto
+26/01/2026;10551;Limeira;SP;Escritório;Papel sulfite A4 (resma);4;26,91;107,64;Loja virtual;Cartão de crédito
+26/01/2026;10552;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Bruno;Boleto
+26/01/2026;10553;Piracicaba;SP;Escrita;Lapiseira 0,5;1;12,90;12,90;Bruno;Pix
+27/01/2026;10554;Piracicaba;SP;Cadernos;Planner semanal 2026;3;59,90;179,70;Ana;Pix
+27/01/2026;10555;Campinas;SP;Escritório;Papel sulfite A4 (resma);2;29,90;59,80;Loja virtual;Cartão de débito
+27/01/2026;10556;São Paulo;SP;Arte;Bloco canson A4 140g;1;24,90;24,90;Loja virtual;Pix
+27/01/2026;10557;São Paulo;SP;Escrita;Marca-texto pastel (kit 6);6;27,50;165,00;Loja virtual;Boleto
+27/01/2026;10558;Campinas;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Loja virtual;Boleto
+27/01/2026;10559;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);3;44,00;132,00;Carla;Pix
+28/01/2026;10560;Piracicaba;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Diego;Cartão de crédito
+28/01/2026;10561;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Bruno;Cartão de débito
+28/01/2026;10562;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;2;34,50;69,00;Ana;Pix
+28/01/2026;10563;Campinas;SP;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Cartão de débito
+28/01/2026;10564;Piracicaba;SP;Arte;Aquarela 24 cores;1;89,00;89,00;Carla;Boleto
+28/01/2026;10565;Rio Claro;SP;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Loja virtual;Cartão de débito
+29/01/2026;10566;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;3;32,90;98,70;Bruno;Pix
+29/01/2026;10567;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;4;34,50;138,00;Bruno;Cartão de crédito
+29/01/2026;10568;Piracicaba;SP;Arte;Pincel chato (kit 5);6;36,00;216,00;Ana;Cartão de crédito
+29/01/2026;10569;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;4;31,05;124,20;Diego;Pix
+29/01/2026;10570;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Diego;Pix
+29/01/2026;10571;Limeira;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Pix
+29/01/2026;10572;Belo Horizonte;MG;Arte;Pincel chato (kit 5);1;36,00;36,00;Loja virtual;Cartão de crédito
+30/01/2026;10573;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Diego;Cartão de crédito
+30/01/2026;10574;Rio Claro;SP;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Loja virtual;Pix
+30/01/2026;10575;Belo Horizonte;MG;Cadernos;Planner semanal 2026;4;53,91;215,64;Loja virtual;Cartão de crédito
+30/01/2026;10576;Piracicaba;SP;Cadernos;Caderno brochura capa dura;6;16,65;99,90;Carla;Pix
+30/01/2026;10577;Piracicaba;SP;Escritório;Grampeador de mesa;3;38,90;116,70;Bruno;Boleto
+31/01/2026;10578;São Paulo;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Loja virtual;Cartão de débito
+31/01/2026;10579;Belo Horizonte;MG;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Boleto
+31/01/2026;10580;Campinas;SP;Arte;Bloco canson A4 140g;1;24,90;24,90;Loja virtual;Pix
+31/01/2026;10581;Belo Horizonte;MG;Cadernos;Planner semanal 2026;1;53,91;53,91;Loja virtual;Cartão de crédito
+31/01/2026;10582;São Paulo;SP;Cadernos;Caderno brochura capa dura;4;18,50;74,00;Loja virtual;Boleto
+31/01/2026;10583;Piracicaba;SP;Cadernos;Planner semanal 2026;2;59,90;119,80;Ana;Cartão de crédito
+31/01/2026;10584;Uberlândia;MG;Arte;Bloco canson A4 140g;5;24,90;124,50;Loja virtual;Cartão de débito
+02/02/2026;10585;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);6;29,90;179,40;Diego;Cartão de débito
+02/02/2026;10586;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Diego;Cartão de crédito
+02/02/2026;10587;Limeira;SP;Cadernos;Caderno universitário 10 matérias;5;32,90;164,50;Loja virtual;Cartão de crédito
+02/02/2026;10588;Piracicaba;SP;Escritório;Grampeador de mesa;4;38,90;155,60;Carla;Pix
+02/02/2026;10589;Piracicaba;SP;Cadernos;Caderno brochura capa dura;6;18,50;111,00;Ana;Boleto
+02/02/2026;10590;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);5;27,50;137,50;Bruno;Cartão de débito
+03/02/2026;10591;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Diego;Cartão de crédito
+03/02/2026;10592;Belo Horizonte;MG;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Loja virtual;Boleto
+03/02/2026;10593;Belo Horizonte;MG;Arte;Pincel chato (kit 5);1;36,00;36,00;Loja virtual;Pix
+03/02/2026;10594;Piracicaba;SP;Cadernos;Planner semanal 2026;3;59,90;179,70;Ana;Cartão de débito
+03/02/2026;10595;Curitiba;PR;Arte;Pincel chato (kit 5);6;32,40;194,40;Loja virtual;Cartão de débito
+03/02/2026;10596;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Bruno;Boleto
+03/02/2026;10597;Piracicaba;SP;Escritório;Grampeador de mesa;4;38,90;155,60;Carla;Pix
+03/02/2026;10598;Uberlândia;MG;Cadernos;Planner semanal 2026;5;59,90;299,50;Loja virtual;Pix
+04/02/2026;10599;Curitiba;PR;Escritório;Pasta sanfonada 12 divisões;2;34,50;69,00;Loja virtual;Cartão de crédito
+04/02/2026;10600;Piracicaba;SP;Escritório;Grampeador de mesa;6;35,01;210,06;Ana;Boleto
+04/02/2026;10601;Piracicaba;SP;Cadernos;Planner semanal 2026;6;59,90;359,40;Bruno;Cartão de débito
+04/02/2026;10602;Piracicaba;SP;Escrita;Lapiseira 0,5;5;12,90;64,50;Carla;Boleto
+04/02/2026;10603;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;170,91;170,91;Bruno;Boleto
+04/02/2026;10604;Campinas;SP;Cadernos;Planner semanal 2026;6;59,90;359,40;Loja virtual;Pix
+05/02/2026;10605;Piracicaba;SP;Arte;Pincel chato (kit 5);5;36,00;180,00;Bruno;Cartão de crédito
+05/02/2026;10606;Campinas;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Cartão de débito
+05/02/2026;10607;Piracicaba;SP;Escritório;Grampeador de mesa;5;35,01;175,05;Carla;Cartão de débito
+05/02/2026;10608;Uberlândia;MG;Escrita;Marca-texto pastel (kit 6);6;27,50;165,00;Loja virtual;Pix
+05/02/2026;10609;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Carla;Cartão de débito
+05/02/2026;10610;Belo Horizonte;MG;Arte;Bloco canson A4 140g;3;24,90;74,70;Loja virtual;Cartão de débito
+05/02/2026;10611;Piracicaba;SP;Escrita;Lapiseira 0,5;3;12,90;38,70;Ana;Boleto
+05/02/2026;10612;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Bruno;Cartão de crédito
+05/02/2026;10613;São Paulo;SP;Arte;Pincel chato (kit 5);4;32,40;129,60;Loja virtual;Boleto
+06/02/2026;10614;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Carla;Cartão de débito
+06/02/2026;10615;Uberlândia;MG;Escrita;Marca-texto pastel (kit 6);5;27,50;137,50;Loja virtual;Pix
+06/02/2026;10616;Campinas;SP;Escritório;Grampeador de mesa;4;38,90;155,60;Loja virtual;Boleto
+06/02/2026;10617;Uberlândia;MG;Cadernos;Planner semanal 2026;6;59,90;359,40;Loja virtual;Cartão de crédito
+06/02/2026;10618;Piracicaba;SP;Escritório;Grampeador de mesa;6;38,90;233,40;Bruno;Pix
+06/02/2026;10619;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);3;24,75;74,25;Carla;Boleto
+07/02/2026;10620;São Paulo;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);3;39,60;118,80;Loja virtual;Cartão de débito
+07/02/2026;10621;São Paulo;SP;Cadernos;Caderno universitário 10 matérias;5;32,90;164,50;Loja virtual;Boleto
+07/02/2026;10622;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;4;32,90;131,60;Bruno;Boleto
+07/02/2026;10623;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Carla;Pix
+07/02/2026;10624;Belo Horizonte;MG;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Loja virtual;Pix
+07/02/2026;10625;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Bruno;Cartão de crédito
+09/02/2026;10626;São Paulo;SP;Cadernos;Caderno brochura capa dura;4;16,65;66,60;Loja virtual;Cartão de débito
+09/02/2026;10627;Piracicaba;SP;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Ana;Cartão de débito
+09/02/2026;10628;Uberlândia;MG;Arte;Aquarela 24 cores;5;89,00;445,00;Loja virtual;Pix
+09/02/2026;10629;Uberlândia;MG;Arte;Bloco canson A4 140g;3;22,41;67,23;Loja virtual;Pix
+09/02/2026;10630;Belo Horizonte;MG;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Cartão de débito
+09/02/2026;10631;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Bruno;Pix
+09/02/2026;10632;Uberlândia;MG;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Loja virtual;Cartão de débito
+09/02/2026;10633;São Paulo;SP;Cadernos;Planner semanal 2026;4;59,90;239,60;Loja virtual;Pix
+09/02/2026;10634;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Carla;Cartão de crédito
+10/02/2026;10635;Piracicaba;SP;Cadernos;Planner semanal 2026;4;59,90;239,60;Diego;Cartão de crédito
+10/02/2026;10636;Campinas;SP;Arte;Bloco canson A4 140g;6;24,90;149,40;Loja virtual;Pix
+10/02/2026;10637;Uberlândia;MG;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Pix
+10/02/2026;10638;Piracicaba;SP;Cadernos;Caderno brochura capa dura;3;18,50;55,50;Diego;Cartão de crédito
+10/02/2026;10639;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Ana;Pix
+11/02/2026;10640;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Diego;Boleto
+11/02/2026;10641;Curitiba;PR;Arte;Aquarela 24 cores;6;89,00;534,00;Loja virtual;Boleto
+11/02/2026;10642;Curitiba;PR;Mochilas;Estojo duplo;2;35,91;71,82;Loja virtual;Cartão de débito
+11/02/2026;10643;Limeira;SP;Arte;Pincel chato (kit 5);1;36,00;36,00;Loja virtual;Cartão de crédito
+11/02/2026;10644;São Paulo;SP;Cadernos;Planner semanal 2026;3;59,90;179,70;Loja virtual;Boleto
+11/02/2026;10645;Piracicaba;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Bruno;Boleto
+11/02/2026;10646;Rio Claro;SP;Arte;Bloco canson A4 140g;6;24,90;149,40;Loja virtual;Cartão de débito
+11/02/2026;10647;Piracicaba;SP;Escritório;Grampeador de mesa;2;38,90;77,80;Bruno;Pix
+12/02/2026;10648;Belo Horizonte;MG;Escrita;Marca-texto pastel (kit 6);1;27,50;27,50;Loja virtual;Boleto
+12/02/2026;10649;Belo Horizonte;MG;Escritório;Grampeador de mesa;2;38,90;77,80;Loja virtual;Boleto
+12/02/2026;10650;Piracicaba;SP;Arte;Aquarela 24 cores;2;80,10;160,20;Diego;Cartão de débito
+12/02/2026;10651;Uberlândia;MG;Escrita;Caneta gel 0,7 (caixa c/ 12);4;44,00;176,00;Loja virtual;Boleto
+12/02/2026;10652;Rio Claro;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Loja virtual;Pix
+12/02/2026;10653;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Diego;Pix
+12/02/2026;10654;Rio Claro;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Loja virtual;Cartão de débito
+12/02/2026;10655;Piracicaba;SP;Arte;Pincel chato (kit 5);2;36,00;72,00;Ana;Cartão de débito
+13/02/2026;10656;São Paulo;SP;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Loja virtual;Cartão de débito
+13/02/2026;10657;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Diego;Pix
+13/02/2026;10658;Uberlândia;MG;Mochilas;Estojo duplo;2;35,91;71,82;Loja virtual;Pix
+13/02/2026;10659;São Paulo;SP;Escritório;Pasta sanfonada 12 divisões;2;34,50;69,00;Loja virtual;Cartão de crédito
+13/02/2026;10660;Limeira;SP;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Loja virtual;Cartão de crédito
+13/02/2026;10661;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Diego;Cartão de crédito
+13/02/2026;10662;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);5;39,60;198,00;Ana;Boleto
+13/02/2026;10663;Uberlândia;MG;Mochilas;Mochila escolar reforçada;1;170,91;170,91;Loja virtual;Pix
+14/02/2026;10664;Piracicaba;SP;Mochilas;Estojo duplo;1;35,91;35,91;Ana;Cartão de crédito
+14/02/2026;10665;Campinas;SP;Cadernos;Caderno universitário 10 matérias;5;32,90;164,50;Loja virtual;Boleto
+14/02/2026;10666;São Paulo;SP;Escritório;Grampeador de mesa;3;38,90;116,70;Loja virtual;Boleto
+14/02/2026;10667;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);4;27,50;110,00;Diego;Cartão de débito
+14/02/2026;10668;Piracicaba;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Ana;Boleto
+14/02/2026;10669;São Paulo;SP;Escrita;Lapiseira 0,5;2;12,90;25,80;Loja virtual;Pix
+14/02/2026;10670;Uberlândia;MG;Cadernos;Caderno universitário 10 matérias;3;29,61;88,83;Loja virtual;Cartão de débito
+16/02/2026;10671;Uberlândia;MG;Escrita;Marca-texto pastel (kit 6);4;27,50;110,00;Loja virtual;Cartão de débito
+16/02/2026;10672;Piracicaba;SP;Cadernos;Planner semanal 2026;3;59,90;179,70;Carla;Cartão de crédito
+16/02/2026;10673;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;1;34,50;34,50;Ana;Cartão de crédito
+16/02/2026;10674;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);4;27,50;110,00;Diego;Cartão de débito
+16/02/2026;10675;Belo Horizonte;MG;Escritório;Papel sulfite A4 (resma);5;29,90;149,50;Loja virtual;Pix
+16/02/2026;10676;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Ana;Cartão de débito
+16/02/2026;10677;Curitiba;PR;Arte;Aquarela 24 cores;2;89,00;178,00;Loja virtual;Pix
+16/02/2026;10678;Piracicaba;SP;Arte;Bloco canson A4 140g;1;22,41;22,41;Bruno;Cartão de crédito
+16/02/2026;10679;Belo Horizonte;MG;Escrita;Caneta gel 0,7 (caixa c/ 12);4;44,00;176,00;Loja virtual;Pix
+17/02/2026;10680;Piracicaba;SP;Arte;Bloco canson A4 140g;1;24,90;24,90;Carla;Boleto
+17/02/2026;10681;Campinas;SP;Cadernos;Caderno universitário 10 matérias;3;29,61;88,83;Loja virtual;Pix
+17/02/2026;10682;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;5;32,90;164,50;Bruno;Cartão de crédito
+17/02/2026;10683;Uberlândia;MG;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Loja virtual;Cartão de crédito
+17/02/2026;10684;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);6;44,00;264,00;Carla;Cartão de débito
+17/02/2026;10685;Uberlândia;MG;Arte;Aquarela 24 cores;2;89,00;178,00;Loja virtual;Pix
+17/02/2026;10686;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);5;44,00;220,00;Diego;Cartão de crédito
+17/02/2026;10687;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Ana;Pix
+18/02/2026;10688;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Ana;Boleto
+18/02/2026;10689;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);4;44,00;176,00;Carla;Cartão de débito
+18/02/2026;10690;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Diego;Cartão de débito
+18/02/2026;10691;Limeira;SP;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Loja virtual;Boleto
+18/02/2026;10692;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Bruno;Cartão de crédito
+18/02/2026;10693;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);3;24,75;74,25;Carla;Pix
+19/02/2026;10694;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Diego;Cartão de crédito
+19/02/2026;10695;Belo Horizonte;MG;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Loja virtual;Cartão de débito
+19/02/2026;10696;Piracicaba;SP;Escritório;Grampeador de mesa;6;38,90;233,40;Carla;Pix
+19/02/2026;10697;Piracicaba;SP;Cadernos;Planner semanal 2026;1;59,90;59,90;Bruno;Pix
+19/02/2026;10698;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Bruno;Pix
+19/02/2026;10699;Campinas;SP;Escritório;Papel sulfite A4 (resma);3;29,90;89,70;Loja virtual;Cartão de débito
+20/02/2026;10700;Rio Claro;SP;Cadernos;Planner semanal 2026;1;59,90;59,90;Loja virtual;Cartão de débito
+20/02/2026;10701;Belo Horizonte;MG;Cadernos;Planner semanal 2026;1;59,90;59,90;Loja virtual;Cartão de crédito
+20/02/2026;10702;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);1;27,50;27,50;Bruno;Boleto
+20/02/2026;10703;Campinas;SP;Cadernos;Planner semanal 2026;5;59,90;299,50;Loja virtual;Boleto
+20/02/2026;10704;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Carla;Cartão de crédito
+20/02/2026;10705;Piracicaba;SP;Cadernos;Planner semanal 2026;3;59,90;179,70;Carla;Cartão de crédito
+20/02/2026;10706;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Ana;Cartão de débito
+20/02/2026;10707;Campinas;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Cartão de crédito
+21/02/2026;10708;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);6;29,90;179,40;Ana;Pix
+21/02/2026;10709;Curitiba;PR;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Loja virtual;Cartão de débito
+21/02/2026;10710;Limeira;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Loja virtual;Boleto
+21/02/2026;10711;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Carla;Boleto
+21/02/2026;10712;Piracicaba;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Carla;Cartão de débito
+21/02/2026;10713;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);6;44,00;264,00;Ana;Cartão de crédito
+23/02/2026;10714;Campinas;SP;Escritório;Grampeador de mesa;4;38,90;155,60;Loja virtual;Cartão de crédito
+23/02/2026;10715;Limeira;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Loja virtual;Pix
+23/02/2026;10716;Piracicaba;SP;Escritório;Grampeador de mesa;5;38,90;194,50;Ana;Cartão de débito
+23/02/2026;10717;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;4;29,61;118,44;Carla;Cartão de crédito
+23/02/2026;10718;Belo Horizonte;MG;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Loja virtual;Boleto
+23/02/2026;10719;Curitiba;PR;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Loja virtual;Cartão de débito
+23/02/2026;10720;Campinas;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Loja virtual;Cartão de crédito
+23/02/2026;10721;Piracicaba;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Bruno;Pix
+24/02/2026;10722;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);5;44,00;220,00;Diego;Pix
+24/02/2026;10723;Piracicaba;SP;Arte;Bloco canson A4 140g;6;24,90;149,40;Diego;Boleto
+24/02/2026;10724;Campinas;SP;Escrita;Lapiseira 0,5;5;12,90;64,50;Loja virtual;Cartão de crédito
+24/02/2026;10725;Piracicaba;SP;Mochilas;Estojo duplo;2;35,91;71,82;Diego;Cartão de crédito
+24/02/2026;10726;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;6;34,50;207,00;Bruno;Boleto
+24/02/2026;10727;Campinas;SP;Arte;Aquarela 24 cores;3;89,00;267,00;Loja virtual;Cartão de crédito
+25/02/2026;10728;Limeira;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Loja virtual;Boleto
+25/02/2026;10729;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Ana;Pix
+25/02/2026;10730;Belo Horizonte;MG;Escrita;Lapiseira 0,5;1;12,90;12,90;Loja virtual;Boleto
+25/02/2026;10731;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);3;24,75;74,25;Carla;Cartão de crédito
+25/02/2026;10732;Limeira;SP;Escrita;Lapiseira 0,5;1;12,90;12,90;Loja virtual;Cartão de débito
+25/02/2026;10733;Piracicaba;SP;Arte;Aquarela 24 cores;2;80,10;160,20;Diego;Cartão de débito
+26/02/2026;10734;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Carla;Boleto
+26/02/2026;10735;Campinas;SP;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Loja virtual;Cartão de débito
+26/02/2026;10736;Piracicaba;SP;Arte;Pincel chato (kit 5);4;36,00;144,00;Diego;Boleto
+26/02/2026;10737;Campinas;SP;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Loja virtual;Boleto
+26/02/2026;10738;Curitiba;PR;Cadernos;Planner semanal 2026;2;59,90;119,80;Loja virtual;Boleto
+26/02/2026;10739;Uberlândia;MG;Escritório;Papel sulfite A4 (resma);6;29,90;179,40;Loja virtual;Pix
+27/02/2026;10740;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;2;31,05;62,10;Bruno;Cartão de débito
+27/02/2026;10741;Limeira;SP;Escritório;Papel sulfite A4 (resma);6;29,90;179,40;Loja virtual;Cartão de débito
+27/02/2026;10742;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;2;34,50;69,00;Diego;Cartão de débito
+27/02/2026;10743;Campinas;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Loja virtual;Boleto
+27/02/2026;10744;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Diego;Boleto
+27/02/2026;10745;São Paulo;SP;Escritório;Pasta sanfonada 12 divisões;2;34,50;69,00;Loja virtual;Boleto
+27/02/2026;10746;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Diego;Cartão de débito
+27/02/2026;10747;Belo Horizonte;MG;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Loja virtual;Pix
+28/02/2026;10748;Uberlândia;MG;Cadernos;Caderno universitário 10 matérias;4;29,61;118,44;Loja virtual;Pix
+28/02/2026;10749;Piracicaba;SP;Escrita;Lapiseira 0,5;1;12,90;12,90;Carla;Cartão de crédito
+28/02/2026;10750;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);5;27,50;137,50;Carla;Cartão de crédito
+28/02/2026;10751;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Carla;Cartão de débito
+28/02/2026;10752;Campinas;SP;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Loja virtual;Cartão de crédito
+02/03/2026;10753;Piracicaba;SP;Cadernos;Caderno brochura capa dura;5;18,50;92,50;Carla;Cartão de débito
+02/03/2026;10754;Campinas;SP;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Loja virtual;Boleto
+02/03/2026;10755;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Bruno;Boleto
+03/03/2026;10756;Piracicaba;SP;Arte;Bloco canson A4 140g;6;24,90;149,40;Carla;Boleto
+03/03/2026;10757;Piracicaba;SP;Cadernos;Planner semanal 2026;3;53,91;161,73;Diego;Cartão de crédito
+04/03/2026;10758;Curitiba;PR;Arte;Pincel chato (kit 5);6;36,00;216,00;Loja virtual;Cartão de débito
+04/03/2026;10759;Uberlândia;MG;Cadernos;Planner semanal 2026;5;59,90;299,50;Loja virtual;Cartão de débito
+04/03/2026;10760;Piracicaba;SP;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Ana;Cartão de crédito
+05/03/2026;10761;Uberlândia;MG;Cadernos;Planner semanal 2026;5;59,90;299,50;Loja virtual;Boleto
+05/03/2026;10762;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);5;29,90;149,50;Bruno;Boleto
+05/03/2026;10763;Belo Horizonte;MG;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Pix
+05/03/2026;10764;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Diego;Boleto
+06/03/2026;10765;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);3;44,00;132,00;Bruno;Cartão de crédito
+06/03/2026;10766;Campinas;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Boleto
+06/03/2026;10767;Uberlândia;MG;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Loja virtual;Pix
+06/03/2026;10768;Rio Claro;SP;Arte;Pincel chato (kit 5);2;36,00;72,00;Loja virtual;Cartão de débito
+06/03/2026;10769;Piracicaba;SP;Escrita;Lapiseira 0,5;1;12,90;12,90;Bruno;Cartão de crédito
+07/03/2026;10770;Piracicaba;SP;Cadernos;Planner semanal 2026;3;59,90;179,70;Diego;Pix
+07/03/2026;10771;Uberlândia;MG;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Loja virtual;Cartão de crédito
+09/03/2026;10772;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Diego;Boleto
+09/03/2026;10773;Uberlândia;MG;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Pix
+09/03/2026;10774;Belo Horizonte;MG;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Pix
+09/03/2026;10775;Limeira;SP;Escrita;Marca-texto pastel (kit 6);1;24,75;24,75;Loja virtual;Cartão de débito
+09/03/2026;10776;Curitiba;PR;Escritório;Pasta sanfonada 12 divisões;4;34,50;138,00;Loja virtual;Boleto
+10/03/2026;10777;Curitiba;PR;Cadernos;Planner semanal 2026;3;59,90;179,70;Loja virtual;Pix
+10/03/2026;10778;Belo Horizonte;MG;Escrita;Caneta gel 0,7 (caixa c/ 12);3;39,60;118,80;Loja virtual;Cartão de crédito
+11/03/2026;10779;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Carla;Cartão de débito
+11/03/2026;10780;Limeira;SP;Escritório;Papel sulfite A4 (resma);3;29,90;89,70;Loja virtual;Pix
+11/03/2026;10781;São Paulo;SP;Cadernos;Planner semanal 2026;2;59,90;119,80;Loja virtual;Cartão de crédito
+11/03/2026;10782;Campinas;SP;Escritório;Papel sulfite A4 (resma);1;26,91;26,91;Loja virtual;Cartão de débito
+11/03/2026;10783;Uberlândia;MG;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Loja virtual;Pix
+11/03/2026;10784;Limeira;SP;Cadernos;Planner semanal 2026;4;53,91;215,64;Loja virtual;Pix
+12/03/2026;10785;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Ana;Boleto
+12/03/2026;10786;Limeira;SP;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Loja virtual;Pix
+13/03/2026;10787;Piracicaba;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Carla;Cartão de débito
+13/03/2026;10788;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Ana;Cartão de débito
+13/03/2026;10789;Piracicaba;SP;Cadernos;Caderno brochura capa dura;3;18,50;55,50;Carla;Cartão de crédito
+14/03/2026;10790;Rio Claro;SP;Escritório;Grampeador de mesa;2;38,90;77,80;Loja virtual;Boleto
+14/03/2026;10791;Rio Claro;SP;Escrita;Lapiseira 0,5;4;12,90;51,60;Loja virtual;Cartão de débito
+16/03/2026;10792;São Paulo;SP;Arte;Aquarela 24 cores;1;89,00;89,00;Loja virtual;Cartão de crédito
+16/03/2026;10793;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Bruno;Cartão de débito
+17/03/2026;10794;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Carla;Cartão de débito
+17/03/2026;10795;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;5;32,90;164,50;Ana;Boleto
+18/03/2026;10796;Piracicaba;SP;Arte;Bloco canson A4 140g;4;24,90;99,60;Ana;Cartão de débito
+18/03/2026;10797;Uberlândia;MG;Escritório;Grampeador de mesa;2;38,90;77,80;Loja virtual;Boleto
+18/03/2026;10798;Piracicaba;SP;Arte;Aquarela 24 cores;6;89,00;534,00;Bruno;Pix
+18/03/2026;10799;Limeira;SP;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Loja virtual;Pix
+19/03/2026;10800;Piracicaba;SP;Cadernos;Caderno brochura capa dura;5;18,50;92,50;Diego;Boleto
+19/03/2026;10801;Piracicaba;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Ana;Cartão de crédito
+19/03/2026;10802;Limeira;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Loja virtual;Pix
+19/03/2026;10803;Limeira;SP;Escrita;Marca-texto pastel (kit 6);1;27,50;27,50;Loja virtual;Boleto
+19/03/2026;10804;Campinas;SP;Escrita;Lapiseira 0,5;5;11,61;58,05;Loja virtual;Cartão de crédito
+20/03/2026;10805;Belo Horizonte;MG;Cadernos;Planner semanal 2026;4;59,90;239,60;Loja virtual;Boleto
+20/03/2026;10806;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Ana;Cartão de débito
+20/03/2026;10807;Campinas;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Cartão de débito
+20/03/2026;10808;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);3;44,00;132,00;Diego;Cartão de débito
+20/03/2026;10809;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Diego;Pix
+20/03/2026;10810;Campinas;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Loja virtual;Boleto
+21/03/2026;10811;Piracicaba;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Bruno;Pix
+21/03/2026;10812;Piracicaba;SP;Escrita;Lapiseira 0,5;1;11,61;11,61;Diego;Cartão de crédito
+23/03/2026;10813;Belo Horizonte;MG;Arte;Pincel chato (kit 5);1;36,00;36,00;Loja virtual;Cartão de crédito
+23/03/2026;10814;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);4;27,50;110,00;Ana;Boleto
+24/03/2026;10815;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);6;29,90;179,40;Diego;Cartão de crédito
+24/03/2026;10816;São Paulo;SP;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Cartão de crédito
+24/03/2026;10817;Piracicaba;SP;Arte;Pincel chato (kit 5);3;36,00;108,00;Diego;Cartão de crédito
+24/03/2026;10818;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Diego;Cartão de crédito
+25/03/2026;10819;Piracicaba;SP;Arte;Aquarela 24 cores;3;89,00;267,00;Ana;Pix
+25/03/2026;10820;Rio Claro;SP;Arte;Pincel chato (kit 5);4;32,40;129,60;Loja virtual;Pix
+25/03/2026;10821;Piracicaba;SP;Arte;Pincel chato (kit 5);6;36,00;216,00;Bruno;Pix
+25/03/2026;10822;Limeira;SP;Escritório;Pasta sanfonada 12 divisões;3;34,50;103,50;Loja virtual;Cartão de débito
+26/03/2026;10823;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);6;27,50;165,00;Diego;Boleto
+26/03/2026;10824;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Bruno;Cartão de crédito
+26/03/2026;10825;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);3;29,90;89,70;Carla;Cartão de crédito
+26/03/2026;10826;Piracicaba;SP;Cadernos;Caderno brochura capa dura;1;16,65;16,65;Ana;Cartão de débito
+27/03/2026;10827;Piracicaba;SP;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Ana;Pix
+27/03/2026;10828;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);1;24,75;24,75;Bruno;Cartão de débito
+28/03/2026;10829;Limeira;SP;Escritório;Pasta sanfonada 12 divisões;1;31,05;31,05;Loja virtual;Pix
+28/03/2026;10830;Curitiba;PR;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Boleto
+28/03/2026;10831;Piracicaba;SP;Arte;Pincel chato (kit 5);5;36,00;180,00;Bruno;Boleto
+30/03/2026;10832;Limeira;SP;Cadernos;Planner semanal 2026;5;59,90;299,50;Loja virtual;Cartão de débito
+30/03/2026;10833;Limeira;SP;Escritório;Papel sulfite A4 (resma);5;29,90;149,50;Loja virtual;Cartão de débito
+30/03/2026;10834;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;3;32,90;98,70;Bruno;Cartão de débito
+30/03/2026;10835;Piracicaba;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Ana;Pix
+30/03/2026;10836;Campinas;SP;Escritório;Grampeador de mesa;6;38,90;233,40;Loja virtual;Pix
+30/03/2026;10837;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;3;32,90;98,70;Bruno;Cartão de débito
+31/03/2026;10838;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;4;32,90;131,60;Ana;Cartão de crédito
+31/03/2026;10839;Curitiba;PR;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Loja virtual;Pix
+31/03/2026;10840;Piracicaba;SP;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Carla;Boleto
+01/04/2026;10841;Belo Horizonte;MG;Cadernos;Planner semanal 2026;2;59,90;119,80;Loja virtual;Cartão de débito
+01/04/2026;10842;Piracicaba;SP;Arte;Pincel chato (kit 5);5;36,00;180,00;Diego;Cartão de crédito
+01/04/2026;10843;Campinas;SP;Escritório;Grampeador de mesa;5;35,01;175,05;Loja virtual;Cartão de débito
+01/04/2026;10844;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;39,60;39,60;Carla;Pix
+02/04/2026;10845;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;3;31,05;93,15;Carla;Cartão de débito
+02/04/2026;10846;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;3;34,50;103,50;Bruno;Pix
+03/04/2026;10847;Belo Horizonte;MG;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Pix
+03/04/2026;10848;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;39,60;79,20;Ana;Cartão de crédito
+03/04/2026;10849;Piracicaba;SP;Cadernos;Caderno brochura capa dura;3;18,50;55,50;Ana;Cartão de crédito
+04/04/2026;10850;Campinas;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Loja virtual;Pix
+04/04/2026;10851;Rio Claro;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Loja virtual;Cartão de débito
+04/04/2026;10852;Uberlândia;MG;Cadernos;Planner semanal 2026;5;59,90;299,50;Loja virtual;Cartão de débito
+04/04/2026;10853;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Bruno;Boleto
+06/04/2026;10854;Curitiba;PR;Escritório;Pasta sanfonada 12 divisões;1;34,50;34,50;Loja virtual;Cartão de débito
+06/04/2026;10855;Piracicaba;SP;Arte;Aquarela 24 cores;1;89,00;89,00;Ana;Cartão de crédito
+06/04/2026;10856;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);5;44,00;220,00;Diego;Boleto
+07/04/2026;10857;Piracicaba;SP;Escrita;Lapiseira 0,5;4;12,90;51,60;Diego;Boleto
+07/04/2026;10858;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Carla;Boleto
+07/04/2026;10859;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Bruno;Cartão de débito
+07/04/2026;10860;Limeira;SP;Cadernos;Caderno brochura capa dura;5;18,50;92,50;Loja virtual;Boleto
+07/04/2026;10861;Curitiba;PR;Arte;Bloco canson A4 140g;5;24,90;124,50;Loja virtual;Pix
+07/04/2026;10862;Curitiba;PR;Escrita;Caneta gel 0,7 (caixa c/ 12);6;44,00;264,00;Loja virtual;Cartão de débito
+08/04/2026;10863;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);1;27,50;27,50;Ana;Cartão de crédito
+08/04/2026;10864;Rio Claro;SP;Escritório;Pasta sanfonada 12 divisões;3;34,50;103,50;Loja virtual;Pix
+09/04/2026;10865;Limeira;SP;Mochilas;Estojo duplo;1;35,91;35,91;Loja virtual;Cartão de débito
+09/04/2026;10866;São Paulo;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Loja virtual;Cartão de crédito
+09/04/2026;10867;Piracicaba;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Ana;Boleto
+09/04/2026;10868;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Carla;Boleto
+10/04/2026;10869;Piracicaba;SP;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Carla;Pix
+10/04/2026;10870;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Diego;Boleto
+11/04/2026;10871;Curitiba;PR;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Loja virtual;Cartão de débito
+11/04/2026;10872;São Paulo;SP;Cadernos;Caderno brochura capa dura;5;16,65;83,25;Loja virtual;Boleto
+11/04/2026;10873;Piracicaba;SP;Arte;Pincel chato (kit 5);6;36,00;216,00;Carla;Boleto
+13/04/2026;10874;Curitiba;PR;Escrita;Lapiseira 0,5;6;11,61;69,66;Loja virtual;Cartão de crédito
+13/04/2026;10875;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Ana;Pix
+14/04/2026;10876;Piracicaba;SP;Cadernos;Planner semanal 2026;2;53,91;107,82;Carla;Cartão de débito
+14/04/2026;10877;Belo Horizonte;MG;Cadernos;Caderno brochura capa dura;5;18,50;92,50;Loja virtual;Cartão de débito
+14/04/2026;10878;Piracicaba;SP;Arte;Aquarela 24 cores;5;89,00;445,00;Bruno;Cartão de crédito
+14/04/2026;10879;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Diego;Cartão de crédito
+15/04/2026;10880;Belo Horizonte;MG;Escritório;Grampeador de mesa;1;38,90;38,90;Loja virtual;Cartão de crédito
+15/04/2026;10881;Campinas;SP;Escrita;Lapiseira 0,5;4;12,90;51,60;Loja virtual;Boleto
+15/04/2026;10882;Curitiba;PR;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Loja virtual;Cartão de débito
+15/04/2026;10883;Campinas;SP;Cadernos;Caderno brochura capa dura;4;18,50;74,00;Loja virtual;Boleto
+15/04/2026;10884;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Carla;Pix
+15/04/2026;10885;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Ana;Cartão de débito
+16/04/2026;10886;Uberlândia;MG;Arte;Aquarela 24 cores;3;89,00;267,00;Loja virtual;Cartão de débito
+16/04/2026;10887;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;39,60;39,60;Carla;Pix
+17/04/2026;10888;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);5;29,90;149,50;Carla;Boleto
+17/04/2026;10889;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);3;44,00;132,00;Carla;Cartão de crédito
+17/04/2026;10890;Curitiba;PR;Arte;Aquarela 24 cores;1;89,00;89,00;Loja virtual;Pix
+17/04/2026;10891;Piracicaba;SP;Cadernos;Planner semanal 2026;1;59,90;59,90;Carla;Cartão de crédito
+18/04/2026;10892;Piracicaba;SP;Escritório;Grampeador de mesa;3;38,90;116,70;Carla;Boleto
+18/04/2026;10893;Piracicaba;SP;Cadernos;Planner semanal 2026;5;59,90;299,50;Diego;Boleto
+20/04/2026;10894;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;6;34,50;207,00;Ana;Boleto
+20/04/2026;10895;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);6;27,50;165,00;Ana;Cartão de débito
+20/04/2026;10896;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Carla;Cartão de débito
+20/04/2026;10897;Rio Claro;SP;Escritório;Grampeador de mesa;5;38,90;194,50;Loja virtual;Cartão de crédito
+20/04/2026;10898;Campinas;SP;Escritório;Grampeador de mesa;6;38,90;233,40;Loja virtual;Boleto
+21/04/2026;10899;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Bruno;Cartão de débito
+21/04/2026;10900;Campinas;SP;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Loja virtual;Cartão de crédito
+21/04/2026;10901;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Ana;Cartão de débito
+21/04/2026;10902;Belo Horizonte;MG;Escrita;Caneta gel 0,7 (caixa c/ 12);2;39,60;79,20;Loja virtual;Cartão de crédito
+21/04/2026;10903;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);5;27,50;137,50;Bruno;Cartão de crédito
+21/04/2026;10904;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);3;29,90;89,70;Diego;Boleto
+22/04/2026;10905;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;5;29,61;148,05;Bruno;Boleto
+22/04/2026;10906;Piracicaba;SP;Arte;Aquarela 24 cores;6;89,00;534,00;Diego;Pix
+23/04/2026;10907;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Ana;Cartão de débito
+23/04/2026;10908;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;3;32,90;98,70;Bruno;Cartão de débito
+23/04/2026;10909;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Ana;Pix
+23/04/2026;10910;Curitiba;PR;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Loja virtual;Boleto
+23/04/2026;10911;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;3;34,50;103,50;Bruno;Pix
+23/04/2026;10912;Rio Claro;SP;Cadernos;Planner semanal 2026;2;59,90;119,80;Loja virtual;Cartão de crédito
+24/04/2026;10913;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Carla;Cartão de débito
+24/04/2026;10914;Uberlândia;MG;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Loja virtual;Pix
+24/04/2026;10915;Limeira;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Loja virtual;Cartão de débito
+24/04/2026;10916;Campinas;SP;Cadernos;Caderno universitário 10 matérias;3;29,61;88,83;Loja virtual;Cartão de crédito
+24/04/2026;10917;Uberlândia;MG;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Loja virtual;Pix
+24/04/2026;10918;Rio Claro;SP;Cadernos;Planner semanal 2026;6;59,90;359,40;Loja virtual;Cartão de débito
+25/04/2026;10919;Belo Horizonte;MG;Escrita;Lapiseira 0,5;1;12,90;12,90;Loja virtual;Cartão de crédito
+25/04/2026;10920;Rio Claro;SP;Escritório;Pasta sanfonada 12 divisões;3;34,50;103,50;Loja virtual;Cartão de crédito
+27/04/2026;10921;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;5;32,90;164,50;Carla;Pix
+27/04/2026;10922;Uberlândia;MG;Arte;Aquarela 24 cores;4;89,00;356,00;Loja virtual;Pix
+27/04/2026;10923;Piracicaba;SP;Arte;Pincel chato (kit 5);3;36,00;108,00;Ana;Boleto
+27/04/2026;10924;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Ana;Cartão de débito
+28/04/2026;10925;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Ana;Cartão de débito
+28/04/2026;10926;São Paulo;SP;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Pix
+29/04/2026;10927;Piracicaba;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Diego;Pix
+29/04/2026;10928;Piracicaba;SP;Escrita;Lapiseira 0,5;6;11,61;69,66;Ana;Cartão de débito
+29/04/2026;10929;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Diego;Cartão de crédito
+29/04/2026;10930;Belo Horizonte;MG;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Loja virtual;Cartão de débito
+29/04/2026;10931;Piracicaba;SP;Arte;Pincel chato (kit 5);6;36,00;216,00;Ana;Cartão de débito
+29/04/2026;10932;Limeira;SP;Arte;Aquarela 24 cores;5;89,00;445,00;Loja virtual;Boleto
+30/04/2026;10933;Piracicaba;SP;Cadernos;Planner semanal 2026;6;59,90;359,40;Ana;Cartão de débito
+30/04/2026;10934;São Paulo;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);4;44,00;176,00;Loja virtual;Cartão de crédito
+01/05/2026;10935;Piracicaba;SP;Escrita;Lapiseira 0,5;2;12,90;25,80;Diego;Boleto
+01/05/2026;10936;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Diego;Pix
+01/05/2026;10937;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);2;24,75;49,50;Diego;Cartão de crédito
+01/05/2026;10938;Campinas;SP;Escrita;Lapiseira 0,5;1;12,90;12,90;Loja virtual;Pix
+01/05/2026;10939;Uberlândia;MG;Escritório;Pasta sanfonada 12 divisões;6;34,50;207,00;Loja virtual;Pix
+02/05/2026;10940;São Paulo;SP;Mochilas;Estojo duplo;1;35,91;35,91;Loja virtual;Cartão de débito
+02/05/2026;10941;Piracicaba;SP;Arte;Aquarela 24 cores;6;89,00;534,00;Diego;Boleto
+02/05/2026;10942;Piracicaba;SP;Arte;Bloco canson A4 140g;2;24,90;49,80;Carla;Cartão de crédito
+04/05/2026;10943;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);4;44,00;176,00;Ana;Pix
+04/05/2026;10944;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;26,91;107,64;Bruno;Pix
+04/05/2026;10945;Piracicaba;SP;Escrita;Lapiseira 0,5;3;12,90;38,70;Ana;Pix
+04/05/2026;10946;Piracicaba;SP;Cadernos;Planner semanal 2026;2;59,90;119,80;Ana;Pix
+04/05/2026;10947;Piracicaba;SP;Arte;Pincel chato (kit 5);4;36,00;144,00;Diego;Cartão de crédito
+05/05/2026;10948;Piracicaba;SP;Cadernos;Caderno brochura capa dura;5;16,65;83,25;Diego;Cartão de crédito
+05/05/2026;10949;Curitiba;PR;Cadernos;Caderno brochura capa dura;5;18,50;92,50;Loja virtual;Cartão de débito
+05/05/2026;10950;Limeira;SP;Arte;Pincel chato (kit 5);4;36,00;144,00;Loja virtual;Boleto
+05/05/2026;10951;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Diego;Cartão de débito
+05/05/2026;10952;Campinas;SP;Escritório;Grampeador de mesa;4;38,90;155,60;Loja virtual;Boleto
+05/05/2026;10953;Limeira;SP;Escritório;Grampeador de mesa;4;35,01;140,04;Loja virtual;Pix
+06/05/2026;10954;Belo Horizonte;MG;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Cartão de crédito
+06/05/2026;10955;Piracicaba;SP;Cadernos;Planner semanal 2026;5;59,90;299,50;Ana;Cartão de débito
+06/05/2026;10956;Piracicaba;SP;Arte;Pincel chato (kit 5);3;36,00;108,00;Diego;Cartão de débito
+06/05/2026;10957;Piracicaba;SP;Arte;Pincel chato (kit 5);3;36,00;108,00;Carla;Boleto
+07/05/2026;10958;Belo Horizonte;MG;Arte;Aquarela 24 cores;4;89,00;356,00;Loja virtual;Cartão de crédito
+07/05/2026;10959;Limeira;SP;Arte;Pincel chato (kit 5);5;36,00;180,00;Loja virtual;Cartão de crédito
+07/05/2026;10960;Limeira;SP;Arte;Aquarela 24 cores;1;89,00;89,00;Loja virtual;Cartão de débito
+07/05/2026;10961;Piracicaba;SP;Arte;Pincel chato (kit 5);3;36,00;108,00;Carla;Boleto
+08/05/2026;10962;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Diego;Cartão de crédito
+08/05/2026;10963;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Bruno;Cartão de crédito
+08/05/2026;10964;Campinas;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);4;44,00;176,00;Loja virtual;Cartão de crédito
+08/05/2026;10965;Piracicaba;SP;Arte;Pincel chato (kit 5);1;36,00;36,00;Carla;Cartão de crédito
+09/05/2026;10966;Campinas;SP;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Cartão de crédito
+09/05/2026;10967;Piracicaba;SP;Arte;Pincel chato (kit 5);4;36,00;144,00;Diego;Boleto
+09/05/2026;10968;Piracicaba;SP;Escritório;Grampeador de mesa;4;38,90;155,60;Ana;Boleto
+11/05/2026;10969;Uberlândia;MG;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Loja virtual;Pix
+11/05/2026;10970;Piracicaba;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Carla;Pix
+11/05/2026;10971;Rio Claro;SP;Arte;Pincel chato (kit 5);4;36,00;144,00;Loja virtual;Cartão de débito
+11/05/2026;10972;Piracicaba;SP;Arte;Bloco canson A4 140g;4;24,90;99,60;Bruno;Boleto
+11/05/2026;10973;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Bruno;Cartão de crédito
+11/05/2026;10974;Campinas;SP;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Loja virtual;Cartão de crédito
+12/05/2026;10975;Piracicaba;SP;Escrita;Lapiseira 0,5;3;12,90;38,70;Bruno;Boleto
+12/05/2026;10976;Belo Horizonte;MG;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Loja virtual;Cartão de crédito
+12/05/2026;10977;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Ana;Cartão de crédito
+12/05/2026;10978;Piracicaba;SP;Cadernos;Planner semanal 2026;4;59,90;239,60;Ana;Cartão de crédito
+12/05/2026;10979;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);6;29,90;179,40;Diego;Cartão de crédito
+13/05/2026;10980;Curitiba;PR;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Cartão de crédito
+13/05/2026;10981;Rio Claro;SP;Arte;Bloco canson A4 140g;6;24,90;149,40;Loja virtual;Cartão de débito
+13/05/2026;10982;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);3;27,50;82,50;Ana;Pix
+13/05/2026;10983;Curitiba;PR;Cadernos;Planner semanal 2026;3;53,91;161,73;Loja virtual;Boleto
+14/05/2026;10984;Rio Claro;SP;Arte;Aquarela 24 cores;1;89,00;89,00;Loja virtual;Cartão de débito
+14/05/2026;10985;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);5;44,00;220,00;Carla;Boleto
+14/05/2026;10986;Limeira;SP;Arte;Pincel chato (kit 5);4;36,00;144,00;Loja virtual;Cartão de crédito
+15/05/2026;10987;Uberlândia;MG;Escritório;Pasta sanfonada 12 divisões;4;34,50;138,00;Loja virtual;Cartão de débito
+15/05/2026;10988;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Bruno;Pix
+15/05/2026;10989;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Ana;Boleto
+15/05/2026;10990;Belo Horizonte;MG;Escritório;Grampeador de mesa;4;38,90;155,60;Loja virtual;Boleto
+15/05/2026;10991;Curitiba;PR;Arte;Bloco canson A4 140g;4;24,90;99,60;Loja virtual;Pix
+16/05/2026;10992;Belo Horizonte;MG;Escritório;Grampeador de mesa;6;38,90;233,40;Loja virtual;Cartão de crédito
+16/05/2026;10993;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Carla;Cartão de crédito
+16/05/2026;10994;Campinas;SP;Cadernos;Caderno brochura capa dura;5;18,50;92,50;Loja virtual;Cartão de débito
+16/05/2026;10995;Limeira;SP;Escrita;Marca-texto pastel (kit 6);4;27,50;110,00;Loja virtual;Cartão de crédito
+18/05/2026;10996;Limeira;SP;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Loja virtual;Cartão de crédito
+18/05/2026;10997;Curitiba;PR;Escrita;Marca-texto pastel (kit 6);1;27,50;27,50;Loja virtual;Pix
+18/05/2026;10998;Limeira;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Loja virtual;Cartão de crédito
+18/05/2026;10999;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Diego;Cartão de débito
+18/05/2026;11000;Piracicaba;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Ana;Pix
+19/05/2026;11001;Piracicaba;SP;Escritório;Grampeador de mesa;2;38,90;77,80;Carla;Boleto
+19/05/2026;11002;Rio Claro;SP;Arte;Aquarela 24 cores;3;89,00;267,00;Loja virtual;Cartão de crédito
+19/05/2026;11003;Campinas;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Loja virtual;Boleto
+20/05/2026;11004;Curitiba;PR;Escritório;Papel sulfite A4 (resma);3;26,91;80,73;Loja virtual;Cartão de crédito
+20/05/2026;11005;São Paulo;SP;Escritório;Grampeador de mesa;6;38,90;233,40;Loja virtual;Cartão de débito
+21/05/2026;11006;Campinas;SP;Escritório;Papel sulfite A4 (resma);2;29,90;59,80;Loja virtual;Cartão de crédito
+21/05/2026;11007;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Ana;Cartão de débito
+21/05/2026;11008;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Bruno;Cartão de crédito
+21/05/2026;11009;Piracicaba;SP;Arte;Bloco canson A4 140g;4;24,90;99,60;Diego;Cartão de crédito
+21/05/2026;11010;Rio Claro;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Cartão de débito
+21/05/2026;11011;Piracicaba;SP;Cadernos;Planner semanal 2026;4;59,90;239,60;Diego;Cartão de débito
+22/05/2026;11012;Uberlândia;MG;Escrita;Lapiseira 0,5;6;12,90;77,40;Loja virtual;Pix
+22/05/2026;11013;Piracicaba;SP;Arte;Aquarela 24 cores;3;80,10;240,30;Bruno;Pix
+22/05/2026;11014;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Ana;Cartão de crédito
+22/05/2026;11015;Belo Horizonte;MG;Arte;Bloco canson A4 140g;3;24,90;74,70;Loja virtual;Boleto
+23/05/2026;11016;São Paulo;SP;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Pix
+23/05/2026;11017;Uberlândia;MG;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Boleto
+23/05/2026;11018;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;4;31,05;124,20;Diego;Cartão de débito
+25/05/2026;11019;Curitiba;PR;Arte;Pincel chato (kit 5);2;36,00;72,00;Loja virtual;Boleto
+25/05/2026;11020;Curitiba;PR;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Loja virtual;Pix
+25/05/2026;11021;Piracicaba;SP;Escrita;Lapiseira 0,5;2;11,61;23,22;Bruno;Cartão de débito
+25/05/2026;11022;Belo Horizonte;MG;Cadernos;Caderno brochura capa dura;2;18,50;37,00;Loja virtual;Cartão de crédito
+25/05/2026;11023;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;6;29,61;177,66;Diego;Cartão de crédito
+25/05/2026;11024;Piracicaba;SP;Arte;Pincel chato (kit 5);5;36,00;180,00;Ana;Cartão de crédito
+26/05/2026;11025;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);5;29,90;149,50;Bruno;Cartão de débito
+26/05/2026;11026;Rio Claro;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Loja virtual;Boleto
+26/05/2026;11027;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Bruno;Cartão de débito
+26/05/2026;11028;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;6;34,50;207,00;Carla;Boleto
+26/05/2026;11029;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Carla;Boleto
+27/05/2026;11030;Piracicaba;SP;Cadernos;Planner semanal 2026;5;59,90;299,50;Bruno;Pix
+27/05/2026;11031;Campinas;SP;Mochilas;Mochila escolar reforçada;1;170,91;170,91;Loja virtual;Pix
+28/05/2026;11032;Curitiba;PR;Cadernos;Caderno universitário 10 matérias;1;29,61;29,61;Loja virtual;Cartão de débito
+28/05/2026;11033;Piracicaba;SP;Arte;Bloco canson A4 140g;4;24,90;99,60;Bruno;Boleto
+28/05/2026;11034;Campinas;SP;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Pix
+28/05/2026;11035;São Paulo;SP;Escrita;Marca-texto pastel (kit 6);2;27,50;55,00;Loja virtual;Cartão de crédito
+28/05/2026;11036;Piracicaba;SP;Mochilas;Estojo duplo;1;35,91;35,91;Diego;Cartão de débito
+29/05/2026;11037;Piracicaba;SP;Cadernos;Caderno brochura capa dura;4;16,65;66,60;Diego;Pix
+29/05/2026;11038;Campinas;SP;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Boleto
+29/05/2026;11039;Piracicaba;SP;Escrita;Lapiseira 0,5;3;12,90;38,70;Diego;Cartão de débito
+29/05/2026;11040;Campinas;SP;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Loja virtual;Boleto
+29/05/2026;11041;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;2;32,90;65,80;Carla;Boleto
+30/05/2026;11042;Piracicaba;SP;Arte;Pincel chato (kit 5);1;36,00;36,00;Bruno;Pix
+30/05/2026;11043;Piracicaba;SP;Cadernos;Planner semanal 2026;5;59,90;299,50;Ana;Cartão de crédito
+01/06/2026;11044;Belo Horizonte;MG;Escritório;Grampeador de mesa;1;38,90;38,90;Loja virtual;Boleto
+01/06/2026;11045;Piracicaba;SP;Escrita;Lapiseira 0,5;4;12,90;51,60;Diego;Boleto
+01/06/2026;11046;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Bruno;Pix
+02/06/2026;11047;Campinas;SP;Arte;Aquarela 24 cores;5;89,00;445,00;Loja virtual;Cartão de débito
+02/06/2026;11048;Piracicaba;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Carla;Pix
+02/06/2026;11049;Uberlândia;MG;Arte;Bloco canson A4 140g;6;24,90;149,40;Loja virtual;Cartão de débito
+02/06/2026;11050;Rio Claro;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);3;44,00;132,00;Loja virtual;Boleto
+02/06/2026;11051;São Paulo;SP;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Pix
+03/06/2026;11052;Piracicaba;SP;Mochilas;Estojo duplo;1;39,90;39,90;Carla;Pix
+03/06/2026;11053;Belo Horizonte;MG;Escrita;Marca-texto pastel (kit 6);6;27,50;165,00;Loja virtual;Cartão de débito
+03/06/2026;11054;Piracicaba;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Bruno;Cartão de crédito
+03/06/2026;11055;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Ana;Cartão de débito
+03/06/2026;11056;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);5;44,00;220,00;Diego;Cartão de débito
+03/06/2026;11057;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);6;44,00;264,00;Ana;Boleto
+04/06/2026;11058;São Paulo;SP;Escritório;Grampeador de mesa;2;38,90;77,80;Loja virtual;Pix
+04/06/2026;11059;Curitiba;PR;Escritório;Grampeador de mesa;4;38,90;155,60;Loja virtual;Cartão de crédito
+04/06/2026;11060;Piracicaba;SP;Cadernos;Planner semanal 2026;1;59,90;59,90;Carla;Cartão de crédito
+04/06/2026;11061;Piracicaba;SP;Arte;Bloco canson A4 140g;3;24,90;74,70;Diego;Boleto
+04/06/2026;11062;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);3;44,00;132,00;Carla;Cartão de débito
+05/06/2026;11063;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Bruno;Cartão de crédito
+05/06/2026;11064;Limeira;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Boleto
+06/06/2026;11065;Piracicaba;SP;Escritório;Grampeador de mesa;5;38,90;194,50;Diego;Pix
+06/06/2026;11066;Piracicaba;SP;Arte;Bloco canson A4 140g;6;22,41;134,46;Ana;Boleto
+08/06/2026;11067;Piracicaba;SP;Escrita;Lapiseira 0,5;3;12,90;38,70;Diego;Boleto
+08/06/2026;11068;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);1;24,75;24,75;Diego;Boleto
+08/06/2026;11069;São Paulo;SP;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Pix
+08/06/2026;11070;Belo Horizonte;MG;Arte;Bloco canson A4 140g;6;24,90;149,40;Loja virtual;Boleto
+08/06/2026;11071;Piracicaba;SP;Escrita;Lapiseira 0,5;2;12,90;25,80;Diego;Cartão de crédito
+09/06/2026;11072;Piracicaba;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Diego;Pix
+09/06/2026;11073;Piracicaba;SP;Cadernos;Caderno brochura capa dura;1;18,50;18,50;Ana;Boleto
+09/06/2026;11074;Piracicaba;SP;Cadernos;Planner semanal 2026;4;59,90;239,60;Carla;Cartão de crédito
+10/06/2026;11075;Uberlândia;MG;Arte;Bloco canson A4 140g;3;24,90;74,70;Loja virtual;Cartão de crédito
+10/06/2026;11076;Piracicaba;SP;Escritório;Grampeador de mesa;3;38,90;116,70;Ana;Pix
+11/06/2026;11077;Belo Horizonte;MG;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Loja virtual;Cartão de débito
+11/06/2026;11078;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;5;34,50;172,50;Carla;Boleto
+11/06/2026;11079;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Ana;Cartão de crédito
+11/06/2026;11080;Rio Claro;SP;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Cartão de débito
+11/06/2026;11081;Piracicaba;SP;Escritório;Grampeador de mesa;5;38,90;194,50;Diego;Cartão de crédito
+12/06/2026;11082;Rio Claro;SP;Arte;Pincel chato (kit 5);6;32,40;194,40;Loja virtual;Boleto
+12/06/2026;11083;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;1;32,90;32,90;Ana;Cartão de débito
+13/06/2026;11084;Piracicaba;SP;Escritório;Grampeador de mesa;2;35,01;70,02;Diego;Pix
+13/06/2026;11085;São Paulo;SP;Escritório;Papel sulfite A4 (resma);2;29,90;59,80;Loja virtual;Pix
+13/06/2026;11086;Rio Claro;SP;Escritório;Papel sulfite A4 (resma);5;29,90;149,50;Loja virtual;Pix
+13/06/2026;11087;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;1;34,50;34,50;Ana;Cartão de crédito
+15/06/2026;11088;Rio Claro;SP;Escritório;Pasta sanfonada 12 divisões;3;34,50;103,50;Loja virtual;Boleto
+15/06/2026;11089;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Ana;Cartão de crédito
+15/06/2026;11090;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;2;34,50;69,00;Ana;Boleto
+15/06/2026;11091;São Paulo;SP;Arte;Pincel chato (kit 5);1;36,00;36,00;Loja virtual;Cartão de débito
+15/06/2026;11092;Piracicaba;SP;Arte;Bloco canson A4 140g;3;22,41;67,23;Diego;Boleto
+15/06/2026;11093;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;26,91;107,64;Bruno;Cartão de débito
+16/06/2026;11094;Piracicaba;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Bruno;Cartão de crédito
+16/06/2026;11095;Piracicaba;SP;Cadernos;Caderno universitário 10 matérias;3;32,90;98,70;Bruno;Cartão de crédito
+16/06/2026;11096;Limeira;SP;Cadernos;Caderno brochura capa dura;5;16,65;83,25;Loja virtual;Cartão de débito
+16/06/2026;11097;Piracicaba;SP;Escritório;Grampeador de mesa;4;35,01;140,04;Ana;Cartão de débito
+16/06/2026;11098;Piracicaba;SP;Arte;Pincel chato (kit 5);4;36,00;144,00;Diego;Cartão de crédito
+17/06/2026;11099;Curitiba;PR;Escrita;Lapiseira 0,5;1;12,90;12,90;Loja virtual;Pix
+17/06/2026;11100;Piracicaba;SP;Mochilas;Mochila escolar reforçada;1;189,90;189,90;Bruno;Cartão de crédito
+17/06/2026;11101;Belo Horizonte;MG;Arte;Bloco canson A4 140g;1;24,90;24,90;Loja virtual;Cartão de crédito
+18/06/2026;11102;Uberlândia;MG;Arte;Bloco canson A4 140g;6;24,90;149,40;Loja virtual;Cartão de débito
+18/06/2026;11103;Uberlândia;MG;Arte;Aquarela 24 cores;1;89,00;89,00;Loja virtual;Cartão de débito
+18/06/2026;11104;São Paulo;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Loja virtual;Boleto
+18/06/2026;11105;Piracicaba;SP;Escrita;Marca-texto pastel (kit 6);6;27,50;165,00;Ana;Cartão de débito
+18/06/2026;11106;Curitiba;PR;Mochilas;Mochila escolar reforçada;2;189,90;379,80;Loja virtual;Pix
+19/06/2026;11107;Limeira;SP;Escrita;Marca-texto pastel (kit 6);6;24,75;148,50;Loja virtual;Pix
+19/06/2026;11108;São Paulo;SP;Mochilas;Estojo duplo;2;35,91;71,82;Loja virtual;Boleto
+19/06/2026;11109;Limeira;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);1;44,00;44,00;Loja virtual;Cartão de débito
+19/06/2026;11110;Uberlândia;MG;Cadernos;Caderno universitário 10 matérias;5;32,90;164,50;Loja virtual;Cartão de débito
+19/06/2026;11111;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;4;34,50;138,00;Ana;Cartão de débito
+20/06/2026;11112;São Paulo;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Loja virtual;Pix
+20/06/2026;11113;Piracicaba;SP;Arte;Bloco canson A4 140g;3;24,90;74,70;Bruno;Cartão de débito
+22/06/2026;11114;Rio Claro;SP;Escritório;Papel sulfite A4 (resma);3;26,91;80,73;Loja virtual;Cartão de débito
+22/06/2026;11115;Piracicaba;SP;Mochilas;Estojo duplo;2;39,90;79,80;Ana;Boleto
+22/06/2026;11116;Piracicaba;SP;Arte;Aquarela 24 cores;3;89,00;267,00;Bruno;Pix
+22/06/2026;11117;Curitiba;PR;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Loja virtual;Pix
+22/06/2026;11118;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);2;39,60;79,20;Bruno;Cartão de débito
+22/06/2026;11119;Piracicaba;SP;Arte;Aquarela 24 cores;2;89,00;178,00;Carla;Cartão de débito
+23/06/2026;11120;Piracicaba;SP;Escritório;Pasta sanfonada 12 divisões;6;34,50;207,00;Ana;Cartão de débito
+23/06/2026;11121;Piracicaba;SP;Cadernos;Caderno brochura capa dura;4;18,50;74,00;Bruno;Pix
+23/06/2026;11122;Limeira;SP;Escritório;Grampeador de mesa;2;38,90;77,80;Loja virtual;Boleto
+23/06/2026;11123;Piracicaba;SP;Arte;Pincel chato (kit 5);4;32,40;129,60;Bruno;Cartão de crédito
+24/06/2026;11124;Piracicaba;SP;Arte;Bloco canson A4 140g;5;24,90;124,50;Diego;Pix
+24/06/2026;11125;Campinas;SP;Arte;Bloco canson A4 140g;6;22,41;134,46;Loja virtual;Cartão de débito
+24/06/2026;11126;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);4;29,90;119,60;Bruno;Cartão de débito
+24/06/2026;11127;Limeira;SP;Escritório;Grampeador de mesa;5;38,90;194,50;Loja virtual;Pix
+24/06/2026;11128;Curitiba;PR;Escrita;Lapiseira 0,5;2;11,61;23,22;Loja virtual;Cartão de crédito
+25/06/2026;11129;Piracicaba;SP;Escrita;Lapiseira 0,5;4;12,90;51,60;Diego;Cartão de débito
+25/06/2026;11130;Piracicaba;SP;Cadernos;Planner semanal 2026;1;59,90;59,90;Diego;Cartão de crédito
+25/06/2026;11131;Piracicaba;SP;Mochilas;Mochila escolar reforçada;2;170,91;341,82;Carla;Pix
+25/06/2026;11132;Belo Horizonte;MG;Mochilas;Estojo duplo;1;39,90;39,90;Loja virtual;Pix
+26/06/2026;11133;Piracicaba;SP;Escrita;Caneta gel 0,7 (caixa c/ 12);6;39,60;237,60;Ana;Pix
+26/06/2026;11134;Curitiba;PR;Escrita;Caneta gel 0,7 (caixa c/ 12);2;44,00;88,00;Loja virtual;Pix
+26/06/2026;11135;Belo Horizonte;MG;Arte;Aquarela 24 cores;5;89,00;445,00;Loja virtual;Cartão de crédito
+26/06/2026;11136;Piracicaba;SP;Arte;Aquarela 24 cores;4;89,00;356,00;Carla;Cartão de crédito
+26/06/2026;11137;Limeira;SP;Escrita;Lapiseira 0,5;6;12,90;77,40;Loja virtual;Cartão de débito
+26/06/2026;11138;Piracicaba;SP;Escritório;Grampeador de mesa;3;38,90;116,70;Ana;Cartão de crédito
+27/06/2026;11139;Piracicaba;SP;Arte;Bloco canson A4 140g;2;24,90;49,80;Ana;Cartão de crédito
+27/06/2026;11140;São Paulo;SP;Mochilas;Estojo duplo;2;39,90;79,80;Loja virtual;Pix
+29/06/2026;11141;Piracicaba;SP;Arte;Bloco canson A4 140g;2;24,90;49,80;Carla;Cartão de débito
+29/06/2026;11142;Curitiba;PR;Escritório;Pasta sanfonada 12 divisões;4;34,50;138,00;Loja virtual;Pix
+30/06/2026;11143;Piracicaba;SP;Escritório;Grampeador de mesa;6;38,90;233,40;Carla;Boleto
+30/06/2026;11144;Piracicaba;SP;Escritório;Papel sulfite A4 (resma);1;29,90;29,90;Ana;Pix
+30/06/2026;11145;Rio Claro;SP;Cadernos;Caderno universitário 10 matérias;6;32,90;197,40;Loja virtual;Pix
+30/06/2026;11146;Limeira;SP;Cadernos;Caderno universitário 10 matérias;5;32,90;164,50;Loja virtual;Cartão de crédito

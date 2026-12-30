@@ -1,0 +1,14 @@
+{
+  "relata": 1,
+  "spec": {
+    "title": "Vendas por mês e categoria",
+    "subtitle": "Faturamento, pedidos e ticket médio",
+    "groups": [{ "column": "Data", "by": "mes" }, { "column": "Categoria" }],
+    "measures": [
+      { "fn": "soma", "column": "Total", "label": "Faturamento" },
+      { "fn": "contagem", "label": "Pedidos" },
+      { "fn": "media", "column": "Total", "label": "Ticket médio" }
+    ],
+    "sort": { "by": "grupo", "desc": false }
+  }
+}

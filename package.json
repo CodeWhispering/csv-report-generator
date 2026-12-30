@@ -1,0 +1,33 @@
+{
+  "name": "csv-report-generator",
+  "version": "1.0.0",
+  "description": "Relata: gera relatórios a partir de CSV (agrupar por mês, somar, contar, filtrar, top N, totais) com gráfico, prontos para imprimir em PDF ou exportar em CSV e Markdown. Painel no navegador (o arquivo não sai do computador) e linha de comando com o mesmo modelo, para automatizar.",
+  "type": "module",
+  "private": true,
+  "author": "NullVulp",
+  "license": "MIT",
+  "bin": {
+    "relata": "bin/relata.js"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "relata": "node bin/relata.js",
+    "exemplo": "node scripts/gerar-exemplo.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/public-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.1"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}

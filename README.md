@@ -2,7 +2,7 @@
 
 # Relata — relatórios a partir de CSV
 
-[![Testes](https://github.com/NullVulp/csv-report-generator/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/csv-report-generator/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/csv-report-generator/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/csv-report-generator/actions/workflows/testes.yml)
 
 Transforma um CSV em relatório pronto para imprimir em PDF. Você agrupa por mês, por cliente ou por categoria; soma, conta, tira média, mínimo e máximo; filtra e fica só com os N maiores. O resultado sai com indicadores, gráfico de barras, tabela com subtotais e total.
 

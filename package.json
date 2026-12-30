@@ -4,7 +4,7 @@
   "description": "Relata: gera relatórios a partir de CSV (agrupar por mês, somar, contar, filtrar, top N, totais) com gráfico, prontos para imprimir em PDF ou exportar em CSV e Markdown. Painel no navegador (o arquivo não sai do computador) e linha de comando com o mesmo modelo, para automatizar.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "bin": {
     "relata": "bin/relata.js"
